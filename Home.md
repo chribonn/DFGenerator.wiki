@@ -6,6 +6,10 @@
 
 This solution is published under the GNU General Public License v2.0 as at 20190326\.
 
+## Where Can I get the setup file rather than the source code?
+
+Go to 
+
 ## Dummy File Generator v2
 
 Dummy File Generator (DFG) is a program that allows you to replicate a directory structure containing sensitive files but replacing the sensitive files with dummy files of your choice.
