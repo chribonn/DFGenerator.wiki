@@ -30,7 +30,7 @@ This approach allows the log file to be edited before being provided to the vend
 
 **Dummy Files Folder**: This is a directory that will hold the dummy files you want to generate. The name of the file is irrelevant. DFG only caters for one of each file type. A starter kit of dummy files is available for download from here.
 
-![](DFG_files/image002.png)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image002.png)
 
 **Search Subtree** and **Replace Subtree** allow you to change the directory path of the source computer (generated when you issued the DIR command) to where the dummy files are to be created on the target computer.
 
@@ -65,7 +65,7 @@ G:\GDPR\CompanyC\2\Z1\728000539ACB\DOC B3.JPG</span>
 
 <span>2.<span style="&quot;Times New Roman&quot;">      The log file is transmitted to a computer on which DFG is installed. Besides the program itself, a directory called Dummy Files</span></span> contains the dummy files that will be generated instead of the original files.
 
-![](DFG_files/image003.PNG)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image003.PNG)
 
 The actual file name of the dummy files is irrelevant. DFG will only copy a file if there is a match on the extension - this allows certain file types to be skipped.
 
@@ -73,17 +73,17 @@ The files within the folder can be files that are readable by the application th
 
 3\. On the vendor computer the directory that will contain the dummy files will be on D:\DFG\Output. Therefore <span class="Code">G:\GDPR\</span> paths will be replaced by <span class="Code">D:\DFG\Output\</span>.
 
-![](DFG_files/image004.PNG)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image004.PNG)
 
 4\. After pressing the start button, the file is processed. Upon completion the status line gives the location of the error log file related to this run. In this case it is <span class="Code">D:\DFG\20190328-162005.log</span>. It is created in the same directory as the log file.
 
-![](DFG_files/image005.PNG)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image005.PNG)
 
 <span class="Code">D:\DFG\20190328-162005.log</span> contains the following text: <span class="Code">Line 4: File extension .spe not catered for</span> This indicates that the file on line 4 <span class="Code">Abstract.spe</span> was not generated because a dummy file with the same extension was not found. This could have been intentional or a dummy file needs to be added to the files in the Dummy Files folder.
 
 5\. In the folder D:\DFG\Output one should find the directory structure with the dummy files.
 
-![](DFG_files/image006.PNG)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image006.PNG)
 
 Feedback and further development
 
