@@ -22,7 +22,7 @@ When the program finishes, a log file will give you a list of skipped extensions
 
 ## Inputs and Outputs
 
-![](DFG_files/image001.jpg)
+![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image001.jpg)
 
 **Select Log File:** Here you provide a text file with a list of directories to be replicated.  On the source machine you can easily generate this list using the command _dir [source path] /a-D /s /B > [filename.log]_. 
 
