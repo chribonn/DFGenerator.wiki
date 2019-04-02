@@ -85,7 +85,7 @@ The files within the folder can be files that are readable by the application th
 
 ![](https://github.com/chribonn/DFGenerator/blob/master/Documentation/DFG_files/image006.PNG)
 
-Feedback and further development
+## Feedback and further development
 
 The source code of this solution are available on GitHub - [https://github.com/chribonn/DFGenerator] (https://github.com/chribonn/DFGenerator).
 
