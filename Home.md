@@ -8,7 +8,7 @@ This solution is published under the GNU General Public License v2.0 as at 20190
 
 ## Where Can I get the setup file rather than the source code?
 
-Go to 
+Go to [the Download page of this Wiki for the pre-compiled version.](https://github.com/chribonn/DFGenerator/wiki/Donwload-the-compiled-version.)
 
 ## Dummy File Generator v2
 
