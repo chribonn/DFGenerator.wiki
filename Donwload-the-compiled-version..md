@@ -1,1 +1,1 @@
-If you don't want to compile the source code, you can download the setup file directly from the Google Drive link [https://drive.google.com/drive/folders/1zTBtld5CG3Ogi5llRBh4JDP8lS2klW4t?usp=sharing](https://drive.google.com/drive/folders/1zTBtld5CG3Ogi5llRBh4JDP8lS2klW4t?usp=sharing).
+If you don't want to compile the source code, you can download the setup file directly from the Google Drive link [https://drive.google.com/drive/folders/1jnwK-ZLGwHwhBhfRhkjmc3T_1VvADZAN?usp=sharing](https://drive.google.com/drive/folders/1jnwK-ZLGwHwhBhfRhkjmc3T_1VvADZAN?usp=sharing).
